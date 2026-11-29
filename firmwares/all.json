@@ -1,0 +1,733 @@
+{
+  "code": 0,
+  "message": "",
+  "results": [
+    {
+      "pattern": "p79c",
+      "versions": [
+        {
+          "version": "1.0.7.3",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/p79c/p79c_1.0.7.3.bin",
+          "md5": "bedcb89328b98cbe3785fbf96efe1073",
+          "changeLog": "\u2022 Improved system stability and fixed known issues."
+        }
+      ]
+    },
+    {
+      "pattern": "k71cn",
+      "versions": [
+        {
+          "version": "7.6.3.15",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/k71cn/k71cn_7.6.3.15.bin",
+          "md5": "e834621da146e6d6840cf7cd876e0a85",
+          "changeLog": "\u2022 Optimized headset usage experience"
+        }
+      ]
+    },
+    {
+      "pattern": "k75cn",
+      "versions": [
+        {
+          "version": "5.1.5.1",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/k75cn/k75cn_5.1.5.1.bin",
+          "md5": "0fea7e6e04f6540bc2cf4db1b4ee53ef",
+          "changeLog": "\u2022 Solve the problem with no sound from one earpod during phone calls\n\u2022 Lower the wearing threshold\n\u2022 Solve the problems with charging\n\u2022 Fix the problem when the music does not play when wearing a single earpod, and then wearing the slave earpod\n\u2022 Optimize master-slave switching"
+        }
+      ]
+    },
+    {
+      "pattern": "o71c",
+      "versions": [
+        {
+          "version": "2.3.9.2",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/o71c/o71c_2.3.9.2.bin",
+          "md5": "95dc15a71d62e370798129c56457fc71",
+          "changeLog": "\u2022 Optimize noise reduction algorithms to enhance noise cancellation performance across various wearing conditions and different noise environments."
+        }
+      ]
+    },
+    {
+      "pattern": "p79ac",
+      "versions": [
+        {
+          "version": "2.1.0.7",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/p79ac/p79ac_2.1.0.7.bin",
+          "md5": "2742d925b65f4c528a0e4e43c3059826",
+          "changeLog": "\u2022 Optimized the audio experience in ANC and Transparency modes.\n\u2022 Improved the stability of multi-device connection switching.\n\u2022 Improved the battery life and charging stability of the charging case.\n\u2022 Fixed known issues."
+        }
+      ]
+    },
+    {
+      "pattern": "q77sc",
+      "versions": [
+        {
+          "version": "1.0.9.0",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/q77sc/q77sc_1.0.9.0.bin",
+          "md5": "6967f502f321ae3d25324e84bb924b2c",
+          "changeLog": "\u2022 Added gesture control for ANC when not connected to a phone;\n\u2022 Improved system stability."
+        }
+      ]
+    },
+    {
+      "pattern": "n77ipc",
+      "versions": [
+        {
+          "version": "1.0.3.8",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n77ipc/n77ipc_1.0.3.8.bin",
+          "md5": "c66d1aef1b183675b9f35730664a6313",
+          "changeLog": "\u2022 Improve user experience"
+        },
+        {
+          "version": "1.0.3.7",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n77ipc/n77ipc_1.0.3.7.bin",
+          "md5": "3871c8f6245aef0dd488df17c3e9efd0",
+          "changeLog": "Added single-ear noise reduction function\nAdded single-ear audio streaming function\nOptimize interaction logic in call scenarios\n*When the single-ear noise reduction function is turned on, it may cause discomfort caused by inconsistent pressure between the left and right ears. This can be alleviated by adjusting the depth of noise reduction or turning off the noise reduction mode."
+        }
+      ]
+    },
+    {
+      "pattern": "n79gcn",
+      "versions": [
+        {
+          "version": "4.2.9.1",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n79gcn/n79gcn_4.2.9.1.bin",
+          "md5": "a92d464731ae1758272ea82e3685da3f",
+          "changeLog": "\u2022 Optimize the experience of some features"
+        },
+        {
+          "version": "4.2.8.8",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n79gcn/n79gcn_4.2.8.8.bin",
+          "md5": "a9e5943ea1ca6096ee00dd38b6b64bbe",
+          "changeLog": "\u2022 Improve user experience"
+        }
+      ]
+    },
+    {
+      "pattern": "n75c",
+      "versions": [
+        {
+          "version": "1.3.6.4",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n75c/n75c_1.3.6.4.bin",
+          "md5": "71bd0c1cbd009ad42593f31e1458d099",
+          "changeLog": "1.Add auto-save switch to second ear for continuous recording\n2.Improve product experience"
+        }
+      ]
+    },
+    {
+      "pattern": "k76cn",
+      "versions": [
+        {
+          "version": "1.1.1.1",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/k76cn/k76cn_1.1.1.1.bin",
+          "md5": "686f2b6013b6383e2ad4d90941894f44",
+          "changeLog": "\u2022 Increased sound volume\n\u2022 Wider sound scene\n\u2022 Save ANC/transparency mode after use"
+        },
+        {
+          "version": "1.1.0.5",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/k76cn/k76cn_1.1.0.5.bin",
+          "md5": "fce6e9206d704aea1efef87201365b1d",
+          "changeLog": ""
+        },
+        {
+          "version": "1.0.9.7",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/k76cn/k76cn_1.0.9.7.bin",
+          "md5": "cb2076e56946301b914e1569c14bd94a",
+          "changeLog": ""
+        },
+        {
+          "version": "1.0.8.8",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/k76cn/k76cn_1.0.8.8.bin",
+          "md5": "7c2d5c6fff1963d3feb278db26a86c92",
+          "changeLog": ""
+        }
+      ]
+    },
+    {
+      "pattern": "o76gcn",
+      "versions": [
+        {
+          "version": "1.2.9.9",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/o76gcn/o76gcn_1.2.9.9.bin",
+          "md5": "c105ea40fbe3c36f9d659be0dfcc12ac",
+          "changeLog": "\u2022 Fixed known issues"
+        }
+      ]
+    },
+    {
+      "pattern": "o76cn",
+      "versions": [
+        {
+          "version": "1.1.9.9",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/o76cn/o76cn_1.1.9.9.bin",
+          "md5": "de7f7659d563c63c4eba8f40d6c23f6d",
+          "changeLog": "\u2022 Fixed known issues"
+        }
+      ]
+    },
+    {
+      "pattern": "n76cn",
+      "versions": [
+        {
+          "version": "4.1.9.1",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n76cn/n76cn_4.1.9.1.bin",
+          "md5": "41b473a41b801b044041195fe1f99a7f",
+          "changeLog": "\u2022 Optimize the experience of some features"
+        },
+        {
+          "version": "4.1.8.8",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n76cn/n76cn_4.1.8.8.bin",
+          "md5": "7ac252dfcd776a67d6fef05070e96d47",
+          "changeLog": "\u2022 Optimized user experience and improved LHDC compatibility"
+        },
+        {
+          "version": "4.1.7.2",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n76cn/n76cn_4.1.7.2.bin",
+          "md5": "1f96c1aca0310905ae91b2a14156b209",
+          "changeLog": "\u2022 Improve user experience"
+        }
+      ]
+    },
+    {
+      "pattern": "p77c",
+      "versions": [
+        {
+          "version": "1.2.2.0",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/p77c/p77c_1.2.2.0.bin",
+          "md5": "b8b542eba454010deacaf3bcaee320fc",
+          "changeLog": "\u2022 Optimized the smoothness of the wind noise reduction mode;\n\u2022 Optimized the connection experience when opening or closing the charging case;\n\u2022 Optimized audio switching when two devices are connected;\n\u2022 Optimized the connection and battery display experience of the earbuds."
+        },
+        {
+          "version": "1.2.1.8",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/p77c/p77c_1.2.1.8.bin",
+          "md5": "e6e59c8169769d7445fc8f6fc0e9695f",
+          "changeLog": ""
+        }
+      ]
+    },
+    {
+      "pattern": "k77scn",
+      "versions": [
+        {
+          "version": "1.0.3.15",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/k77scn/k77scn_1.0.3.15.bin",
+          "md5": "7011fc57c9b948ef96a98a65fdc83378",
+          "changeLog": "\u2022 Bug fixes, optimizations, and product experience improvements\n\u2022 This version takes a long time to upgrade, about 5-10 minutes depending on environmental factors, please wait patiently"
+        }
+      ]
+    },
+    {
+      "pattern": "o71btc",
+      "versions": [
+        {
+          "version": "1.5.3.2",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/o71btc/o71btc_1.5.3.2.bin",
+          "md5": "5ae44057d694793482217ddcd9febf38",
+          "changeLog": "\u2022 Optimize noise reduction algorithms to enhance noise cancellation performance across various wearing conditions and different noise environments."
+        }
+      ]
+    },
+    {
+      "pattern": "o70cc",
+      "versions": [
+        {
+          "version": "2.1.2.9",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/o70cc/o70cc_2.1.2.9.bin",
+          "md5": "93fb54e2de59fc0d201902a67652392d",
+          "changeLog": "\u2022 Optimized dual-device connection and call transfer experience\n\u2022 Improved audio quality and noise cancellation\n\u2022 Enhanced gesture controls"
+        }
+      ]
+    },
+    {
+      "pattern": "p76c",
+      "versions": [
+        {
+          "version": "1.2.3.7",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/p76c/p76c_1.2.3.7.bin",
+          "md5": "3c8181c6d81106799189b62b7f3c34e8",
+          "changeLog": "\u2022 Improved connection and reconnection stability;\n\u2022 Optimized the audio playback experience in certain scenarios;\n\u2022 Improved system stability;\n\u2022 Fixed known issues."
+        },
+        {
+          "version": "1.2.3.6",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/p76c/p76c_1.2.3.6.bin",
+          "md5": "e822b34c355e3b6b354a8573369d0f08",
+          "changeLog": ""
+        }
+      ]
+    },
+    {
+      "pattern": "n74ac",
+      "versions": [
+        {
+          "version": "1.0.4.7",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n74ac/n74ac_1.0.4.7.bin",
+          "md5": "abba7e97ede6f7452357f4a2d3e7bd18",
+          "changeLog": "Optimize user experience"
+        }
+      ]
+    },
+    {
+      "pattern": "l76c",
+      "versions": [
+        {
+          "version": "1.1.1.6",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/l76c/l76c_1.1.1.6.bin",
+          "md5": "894e9442db8a6e5121a204e10af9bcc6",
+          "changeLog": "\u2022 Optimizations and user experience improvements."
+        },
+        {
+          "version": "1.1.1.5",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/l76c/l76c_1.1.1.5.bin",
+          "md5": "11de0d87c8d74dedbb80c39208fea72c",
+          "changeLog": "\u2022 Various bug fixes and performance improvements."
+        },
+        {
+          "version": "1.1.1.3",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/l76c/l76c_1.1.1.3.bin",
+          "md5": "a8d5f85de7189b2dc2b0e8beda8a67bf",
+          "changeLog": "\u2022 Various bug fixes and performance improvements."
+        },
+        {
+          "version": "1.1.1.0",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/l76c/l76c_1.1.1.0.bin",
+          "md5": "56d5d128a97766589c846fc36231bef4",
+          "changeLog": "\u2022 Various bug fixes and performance improvements."
+        }
+      ]
+    },
+    {
+      "pattern": "q74cc",
+      "versions": [
+        {
+          "version": "1.1.5.5",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/q74cc/q74cc_1.1.5.5.bin",
+          "md5": "e27299bce0ef86b6ab711ecc58fd43ea",
+          "changeLog": "\u2022 Added a shortcut gesture for taking photos;\n\u2022 Optimized sound quality;\n\u2022 Optimized the connection experience between the earbuds and your phone;\n\u2022 Fixed known issues."
+        }
+      ]
+    },
+    {
+      "pattern": "o77cn",
+      "versions": [
+        {
+          "version": "1.1.7.8",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/o77cn/o77cn_1.1.7.8.bin",
+          "md5": "a741794eed3dc52462b8961877071cc5",
+          "changeLog": "\u2022 Improved system stability.\n\u2022 Fixed known issues."
+        }
+      ]
+    },
+    {
+      "pattern": "n77cn",
+      "versions": [
+        {
+          "version": "1.0.3.8",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n77cn/n77cn_1.0.3.8.bin",
+          "md5": "c66d1aef1b183675b9f35730664a6313",
+          "changeLog": "\u2022 Improve user experience"
+        },
+        {
+          "version": "1.0.3.6",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n77cn/n77cn_1.0.3.6.bin",
+          "md5": "c80876d46c53047bacfd39d107f50d99",
+          "changeLog": "\u2022 Fix volume issues when connected to iOS devices\n\u2022 Fix occasional static noise problems\n\u2022 Fix occasional disconnection issues"
+        },
+        {
+          "version": "1.0.3.2",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n77cn/n77cn_1.0.3.2.bin",
+          "md5": "54d01d6ded690ea253f1f6b4f6a1b466",
+          "changeLog": "\u2022 Optimized Xiaomi's proprietary ANC wind noise resistance\n\u2022 Optimized the ANC active noise cancellation logic"
+        }
+      ]
+    },
+    {
+      "pattern": "o73cn",
+      "versions": [
+        {
+          "version": "1.0.3.6",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/o73cn/o73cn_1.0.3.6.bin",
+          "md5": "7fe88fdc21d64d889336d66872ac1c6f",
+          "changeLog": "1. Optimize the partial experience of connect to two devices.\n2. Optimize the partial experience of the prompt sound."
+        }
+      ]
+    },
+    {
+      "pattern": "n77scn",
+      "versions": [
+        {
+          "version": "1.0.2.2",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n77scn/n77scn_1.0.2.2.bin",
+          "md5": "b658e92dd7e1f7df2af3fbd48ee21c3b",
+          "changeLog": "Fix known issues"
+        }
+      ]
+    },
+    {
+      "pattern": "m75acn",
+      "versions": [
+        {
+          "version": "4.0.3.9",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/m75acn/m75acn_4.0.3.9.bin",
+          "md5": "3c5fcbd14353fdb14653c72f624790ca",
+          "changeLog": "\u2022 Various bug fixes and performance improvements."
+        },
+        {
+          "version": "4.0.3.8",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/m75acn/m75acn_4.0.3.8.bin",
+          "md5": "0a7857719eac4c046e25353d3ea04376",
+          "changeLog": "\u2022 Fix known issues and improve system stability."
+        }
+      ]
+    },
+    {
+      "pattern": "p75cn",
+      "versions": [
+        {
+          "version": "1.8.9.5",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/p75cn/p75cn_1.8.9.5.bin",
+          "md5": "cb00562648ef71cb3060a495efac2154",
+          "changeLog": "\u2022 Add prompt tones at the start and end of translation;\n\u2022 Fix known issues and improve user experience."
+        }
+      ]
+    },
+    {
+      "pattern": "q74ucn",
+      "versions": [
+        {
+          "version": "1.5.1.4",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/q74ucn/q74ucn_1.5.1.4.bin",
+          "md5": "6909e395bfe642250b42a1aa369bea8d",
+          "changeLog": "\u2022 Optimized the earbuds experience;\n\u2022 Fixed known issues."
+        },
+        {
+          "version": "1.5.1.2",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/q74ucn/q74ucn_1.5.1.2.bin",
+          "md5": "bb0ad069907d52cff67ef9507df01ec4",
+          "changeLog": ""
+        }
+      ]
+    },
+    {
+      "pattern": "o74cn",
+      "versions": [
+        {
+          "version": "1.1.0.3",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/o74cn/o74cn_1.1.0.3.bin",
+          "md5": "54897af4b9b43a942253e6abc2901f81",
+          "changeLog": "\u2022 Optimize the experience of some functions."
+        }
+      ]
+    },
+    {
+      "pattern": "o77sc",
+      "versions": [
+        {
+          "version": "2.0.6.0",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/o77sc/o77sc_2.0.6.0.bin",
+          "md5": "4e9388f5f81d67913ab5825dd9a1e233",
+          "changeLog": "\u2022 Fix security vulnerabilities."
+        }
+      ]
+    },
+    {
+      "pattern": "l71c",
+      "versions": [
+        {
+          "version": "2.5.7.4",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/l71c/l71c_2.5.7.4.bin",
+          "md5": "5647e11608b61261b5dabc49208671d3",
+          "changeLog": "\u2022 Various bug fixes and performance improvements."
+        },
+        {
+          "version": "2.5.7.3",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/l71c/l71c_2.5.7.3.bin",
+          "md5": "795d26b278c40cf77460be4a1626dd37",
+          "changeLog": "\u2022 Various bug fixes and performance improvements."
+        },
+        {
+          "version": "2.5.5.7",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/l71c/l71c_2.5.5.7.bin",
+          "md5": "8d2fdde70ec97af04eca688d504ffe0e",
+          "changeLog": "\u2022 Various bug fixes and performance improvements."
+        }
+      ]
+    },
+    {
+      "pattern": "p76sc",
+      "versions": [
+        {
+          "version": "1.1.1.7",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/p76sc/p76sc_1.1.1.7.bin",
+          "md5": "322eb51290de59febe96ce52428e105c",
+          "changeLog": "\u2022 Optimized the connection and reconnection experience of the earbuds;\n\u2022 Optimized the sound quality in certain scenarios;\n\u2022 Improved system stability;\n\u2022 Fixed known issues."
+        }
+      ]
+    },
+    {
+      "pattern": "o77i",
+      "versions": [
+        {
+          "version": "1.1.7.8",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/india/o77i/o77i_1.1.7.8.bin",
+          "md5": "a741794eed3dc52462b8961877071cc5",
+          "changeLog": "\u2022 Improved system stability.\n\u2022 Fixed known issues."
+        }
+      ]
+    },
+    {
+      "pattern": "n77in",
+      "versions": [
+        {
+          "version": "2.0.4.0",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/india/n77in/n77in_2.0.4.0.bin",
+          "md5": "885eedf309c23e569072db6765441cd6",
+          "changeLog": "Improve user experience"
+        }
+      ]
+    },
+    {
+      "pattern": "o77g",
+      "versions": [
+        {
+          "version": "1.1.7.8",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/o77g/o77g_1.1.7.8.bin",
+          "md5": "a741794eed3dc52462b8961877071cc5",
+          "changeLog": "\u2022 Improved system stability.\n\u2022 Fixed known issues."
+        }
+      ]
+    },
+    {
+      "pattern": "o74g",
+      "versions": [
+        {
+          "version": "3.1.0.5",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/o74g/o74g_3.1.0.5.bin",
+          "md5": "3d6899f1653850363857770ada9c6d3e",
+          "changeLog": "\u2022 Optimize the partial experience of connect to two devices."
+        }
+      ]
+    },
+    {
+      "pattern": "l76g",
+      "versions": [
+        {
+          "version": "2.0.2.2",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/l76g/l76g_2.0.2.2.bin",
+          "md5": "716e00dbf58bd7bf56a9ad2ff905af76",
+          "changeLog": "\u2022 Various bug fixes and performance improvements."
+        },
+        {
+          "version": "2.0.1.7",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/l76g/l76g_2.0.1.7.bin",
+          "md5": "1d45e45c3dd9870fdc01a66956e6becf",
+          "changeLog": "\u2022 Various bug fixes and performance improvements."
+        }
+      ]
+    },
+    {
+      "pattern": "p75g",
+      "versions": [
+        {
+          "version": "5.0.9.3",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/p75g/p75g_5.0.9.3.bin",
+          "md5": "03bd593836fdc029fff201b3c61639b6",
+          "changeLog": "\u2022 Supports Android Find Hub.\n\u2022 Enhanced user experience for other features."
+        }
+      ]
+    },
+    {
+      "pattern": "p76gl",
+      "versions": [
+        {
+          "version": "3.2.2.6",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/p76gl/p76gl_3.2.2.6.bin",
+          "md5": "6313cadbf54dd0372ab4489a1c63db63",
+          "changeLog": "\u2022 Optimize the functional experience of immersive commute\n\u2022 Optimize the functional experience of volume adjustment\n\u2022 Optimize the experience of some other functions"
+        }
+      ]
+    },
+    {
+      "pattern": "l71g",
+      "versions": [
+        {
+          "version": "4.5.6.3",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/l71g/l71g_4.5.6.3.bin",
+          "md5": "d5273bd33f28395534046fc1cdfd7be2",
+          "changeLog": "\u2022 Fix some known issues\n\u2022 Support Google Fast Pair Service"
+        },
+        {
+          "version": "4.5.6.3",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/l71g/l71g_4.5.6.3.dfu",
+          "md5": "d5273bd33f28395534046fc1cdfd7be2",
+          "changeLog": "\u2022 Fix some known issues\n\u2022 Support Google Fast Pair Service"
+        }
+      ]
+    },
+    {
+      "pattern": "p79g",
+      "versions": [
+        {
+          "version": "3.0.6.5",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/p79g/p79g_3.0.6.5.bin",
+          "md5": "a01e50304d55b41101fc596973d45cf3",
+          "changeLog": "\u2022 Optimized the communication experience between the charging case and earbuds.\n\u2022 Improved system stability."
+        }
+      ]
+    },
+    {
+      "pattern": "k71g",
+      "versions": [
+        {
+          "version": "8.6.2.0",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/k71g/k71g_8.6.2.0.bin",
+          "md5": "feaddcaf8d2306b9822c57ef2d6f2e82",
+          "changeLog": "\u2022 Bug fixes"
+        }
+      ]
+    },
+    {
+      "pattern": "o76gl",
+      "versions": [
+        {
+          "version": "1.3.9.9",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/o76gl/o76gl_1.3.9.9.bin",
+          "md5": "2c6500c085157d687084a17b939ad9c8",
+          "changeLog": "\u2022 Fixed known issues"
+        }
+      ]
+    },
+    {
+      "pattern": "o71g",
+      "versions": [
+        {
+          "version": "5.3.2.3",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/o71g/o71g_5.3.2.3.bin",
+          "md5": "d4f2f9c77b2122bd3219f86339cee37c",
+          "changeLog": "1.Add: Personalized Dimensional Audio\n2.Optimize: Adaptive Noise Cancellation\n3.Improve user experience"
+        }
+      ]
+    },
+    {
+      "pattern": "p79ag",
+      "versions": [
+        {
+          "version": "1.1.0.7",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/p79ag/p79ag_1.1.0.7.bin",
+          "md5": "86f3ac92ba7548a0e896e0eac42cff0f",
+          "changeLog": "\u2022 Optimized Bluetooth connection stability.\n\u2022 Improved multi-device connection experience.\n\u2022 Improved system stability."
+        }
+      ]
+    },
+    {
+      "pattern": "n76g",
+      "versions": [
+        {
+          "version": "4.3.9.1",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/n76g/n76g_4.3.9.1.bin",
+          "md5": "943ad14dde950c8a69749eda3edf5b7b",
+          "changeLog": "\u2022 Optimize the experience of some features"
+        },
+        {
+          "version": "4.3.7.7",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/n76g/n76g_4.3.7.7.bin",
+          "md5": "1bcda95e5b5595098429166d7fb6793d",
+          "changeLog": "\u2022 Optimize connection issues\n\u2022 Optimize ANC experience\n\u2022 Improve spatial audio effects"
+        }
+      ]
+    },
+    {
+      "pattern": "n75g",
+      "versions": [
+        {
+          "version": "3.1.0.2",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/n75g/n75g_3.1.0.2.bin",
+          "md5": "ecc888785f343ed9c3034704fd8418ff",
+          "changeLog": "1.Add auto-save switch to second ear for continuous recording\n2.Add localized sound prompts to recordings\n3.Improve product experience"
+        }
+      ]
+    },
+    {
+      "pattern": "k76g_white",
+      "versions": [
+        {
+          "version": "1.1.1.1",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/k76g_white/k76g_white_1.1.1.1.bin",
+          "md5": "cfbb816f9266d79f82b864feb981b54e",
+          "changeLog": "\u2022 Increased sound volume\n\u2022 Wider sound scene\n\u2022 Save ANC/transparency mode after use"
+        },
+        {
+          "version": "1.0.9.9",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/k76g_white/k76g_white_1.0.9.9.bin",
+          "md5": "af9461fdfa229176a9e12d5d717a21ff",
+          "changeLog": "\u2022 Bug fixes and performance improvements"
+        }
+      ]
+    },
+    {
+      "pattern": "k76g_black",
+      "versions": [
+        {
+          "version": "1.1.1.1",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/k76g_black/k76g_black_1.1.1.1.bin",
+          "md5": "b076b2b2e266625006ae4f3ba1947e91",
+          "changeLog": "\u2022 Increased sound volume\n\u2022 Wider sound scene\n\u2022 Save ANC/transparency mode after use"
+        },
+        {
+          "version": "1.0.9.9",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/k76g_black/k76g_black_1.0.9.9.bin",
+          "md5": "aaf7ffb564d1ff4534d0093e9bba7df1",
+          "changeLog": "\u2022 Bug fixes and performance improvements"
+        }
+      ]
+    },
+    {
+      "pattern": "o71btg",
+      "versions": [
+        {
+          "version": "3.3.5.2",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/o71btg/o71btg_3.3.5.2.bin",
+          "md5": "0374ce08084715b2a8f9bd9b6f6b76e3",
+          "changeLog": "Optimize Spatial Audio effects\nImprove  prompt sound effects\nOptimize Harman AudioEFX tuning"
+        }
+      ]
+    },
+    {
+      "pattern": "o70cg",
+      "versions": [
+        {
+          "version": "3.0.2.9",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/o70cg/o70cg_3.0.2.9.bin",
+          "md5": "e2a0b5b902287d05aa220b49f3aac816",
+          "changeLog": "\u2022 Optimized dual-device connection and call transfer experience\n\u2022 Improved audio quality and noise cancellation\n\u2022 Enhanced gesture controls"
+        }
+      ]
+    },
+    {
+      "pattern": "k75g",
+      "versions": [
+        {
+          "version": "5.3.3.9",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/k75g/k75g_5.3.3.9.bin",
+          "md5": "8a099f6fcd0108e244c9070369ddb772",
+          "changeLog": "\u2022 Optimize ANC performance.\n\u2022 Update mode saving function.\n\u2022 Save ANC/transparency mode after use."
+        }
+      ]
+    },
+    {
+      "pattern": "p77g",
+      "versions": [
+        {
+          "version": "5.2.0.4",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/p77g/p77g_5.2.0.4.bin",
+          "md5": "0e4cd6b6baafcb9fa74eeb822553b3cf",
+          "changeLog": "\u2022 Optimized the switching experience of the wind noise reduction mode;\n\u2022 Optimized audio switching when two devices are connected;\n\u2022 Improved the connection stability between the earbuds and your phone;\n\u2022 Fixed known issues."
+        },
+        {
+          "version": "5.2.0.2",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/p77g/p77g_5.2.0.2.bin",
+          "md5": "f5834e6408746c1595c51b8419e6a917",
+          "changeLog": "\u2022 Added support for LHDC HD Bluetooth audio codec."
+        }
+      ]
+    }
+  ]
+}
