@@ -82,6 +82,7 @@
 | 2717 | 509d | 1.1.9.9 | [1.1.9.9](./china/o76cn/o76cn_1.1.9.9.bin) | CHINA | de7f7659d563c63c4eba8f40d6c23f6d |
 
 # REDMI Buds 6 Pro 电竞版
+REDMI Buds 6 Pro Gaming
 | VID | PID | Version | Link | Region | MD5 |
 |-|-|-|-|-|-|
 | 2717 | 50af | 1.2.9.9 | [1.2.9.9](./china/o76gcn/o76gcn_1.2.9.9.bin) | CHINA | c105ea40fbe3c36f9d659be0dfcc12ac |
@@ -122,11 +123,13 @@
 | 2717 | 50e5 | 3.2.2.6 | [3.2.2.6](./global/p76gl/p76gl_3.2.2.6.bin) | GLOBAL | 6313cadbf54dd0372ab4489a1c63db63 |
 
 # REDMI Buds 8 活力版
+REDMI Buds 8 Active
 | VID | PID | Version | Link | Region | MD5 |
 |-|-|-|-|-|-|
 | 2717 | 50e1 | 1.0.7.3 | [1.0.7.3](./china/p79c/p79c_1.0.7.3.bin) | CHINA | bedcb89328b98cbe3785fbf96efe1073 |
 
 # REDMI Buds 8 青春版
+REDMI Buds 8 Youth
 | VID | PID | Version | Link | Region | MD5 |
 |-|-|-|-|-|-|
 | 2717 | 50ee | 2.1.0.7 | [2.1.0.7](./china/p79ac/p79ac_2.1.0.7.bin) | CHINA | 2742d925b65f4c528a0e4e43c3059826 |
@@ -147,6 +150,7 @@
 | 2717 | 50f0 | 3.0.2.9 | [3.0.2.9](./global/o70cg/o70cg_3.0.2.9.bin) | GLOBAL | e2a0b5b902287d05aa220b49f3aac816 |
 
 # REDMI 头戴降噪耳机
+REDMI Headphones Neo
 | VID | PID | Version | Link | Region | MD5 |
 |-|-|-|-|-|-|
 | 2717 | 50fb | 2.1.2.9 | [2.1.2.9](./china/o70cc/o70cc_2.1.2.9.bin) | CHINA | 93fb54e2de59fc0d201902a67652392d |
@@ -206,22 +210,26 @@
 | 2717 | 50d7 | 3.1.0.5 | [3.1.0.5](./global/o74g/o74g_3.1.0.5.bin) | GLOBAL | 3d6899f1653850363857770ada9c6d3e |
 
 # Xiaomi 开放式耳机
+Xiaomi OpenWear Stereo
 | VID | PID | Version | Link | Region | MD5 |
 |-|-|-|-|-|-|
 | 2717 | 507f | 1.0.4.7 | [1.0.4.7](./china/n74ac/n74ac_1.0.4.7.bin) | CHINA | abba7e97ede6f7452357f4a2d3e7bd18 |
 
 # Xiaomi 开放式耳机 Pro
+Xiaomi OpenWear Stereo Pro
 | VID | PID | Version | Link | Region | MD5 |
 |-|-|-|-|-|-|
 | 2717 | 50b8 | 1.1.0.3 | [1.1.0.3](./china/o74cn/o74cn_1.1.0.3.bin) | CHINA | 54897af4b9b43a942253e6abc2901f81 |
 
 # Xiaomi 耳夹式耳机
+Xiaomi Clip
 | VID | PID | Version | Link | Region | MD5 |
 |-|-|-|-|-|-|
 | 2717 | 50db | 1.5.1.2 | [1.5.1.2](./china/q74ucn/q74ucn_1.5.1.2.bin) | CHINA | bb0ad069907d52cff67ef9507df01ec4 |
 | 2717 | 50db | 1.5.1.4 | [1.5.1.4](./china/q74ucn/q74ucn_1.5.1.4.bin) | CHINA | 6909e395bfe642250b42a1aa369bea8d |
 
 # Xiaomi 骨传导耳机2
+Xiaomi Bone Conduction Headphones 2
 | VID | PID | Version | Link | Region | MD5 |
 |-|-|-|-|-|-|
 | 2717 | 50b5 | 1.0.3.6 | [1.0.3.6](./china/o73cn/o73cn_1.0.3.6.bin) | CHINA | 7fe88fdc21d64d889336d66872ac1c6f |
