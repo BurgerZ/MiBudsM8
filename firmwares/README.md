@@ -53,9 +53,11 @@
 | VID | PID | Version | Link | Region | MD5 |
 |-|-|-|-|-|-|
 | 2717 | 506c | 4.1.7.2 | [4.1.7.2](./china/n76cn/n76cn_4.1.7.2.bin) | CHINA | 1f96c1aca0310905ae91b2a14156b209 |
+| 2717 | 506c | 4.1.7.9 | [4.1.7.9](./china/n76cn/n76cn_4.1.7.9.bin) | CHINA | b4f65c7f2b624071c55dcfbb3083f57c |
 | 2717 | 506c | 4.1.8.8 | [4.1.8.8](./china/n76cn/n76cn_4.1.8.8.bin) | CHINA | 7ac252dfcd776a67d6fef05070e96d47 |
 | 2717 | 506c | 4.1.9.1 | [4.1.9.1](./china/n76cn/n76cn_4.1.9.1.bin) | CHINA | 41b473a41b801b044041195fe1f99a7f |
 | 2717 | 506d | 4.3.7.7 | [4.3.7.7](./global/n76g/n76g_4.3.7.7.bin) | GLOBAL | 1bcda95e5b5595098429166d7fb6793d |
+| 2717 | 506d | 4.3.8.8 | [4.3.8.8](./global/n76g/n76g_4.3.8.8.bin) | GLOBAL | 137e243fb776e44ca6f00930143c9b1a |
 | 2717 | 506d | 4.3.9.1 | [4.3.9.1](./global/n76g/n76g_4.3.9.1.bin) | GLOBAL | 943ad14dde950c8a69749eda3edf5b7b |
 
 # Redmi Buds 5 Pro Gaming
