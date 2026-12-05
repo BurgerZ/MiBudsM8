@@ -180,6 +180,12 @@
           "changeLog": "\u2022 Optimized user experience and improved LHDC compatibility"
         },
         {
+          "version": "4.1.7.9",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n76cn/n76cn_4.1.7.9.bin",
+          "md5": "b4f65c7f2b624071c55dcfbb3083f57c",
+          "changeLog": "\u2022 Improve user experience"
+        },
+        {
           "version": "4.1.7.2",
           "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/china/n76cn/n76cn_4.1.7.2.bin",
           "md5": "1f96c1aca0310905ae91b2a14156b209",
@@ -625,6 +631,12 @@
           "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/n76g/n76g_4.3.9.1.bin",
           "md5": "943ad14dde950c8a69749eda3edf5b7b",
           "changeLog": "\u2022 Optimize the experience of some features"
+        },
+        {
+          "version": "4.3.8.8",
+          "url": "https://cdn.jsdelivr.net/gh/BurgerZ/MiBudsM8@master/firmwares/global/n76g/n76g_4.3.8.8.bin",
+          "md5": "137e243fb776e44ca6f00930143c9b1a",
+          "changeLog": "\u2022 Improve user experience"
         },
         {
           "version": "4.3.7.7",
