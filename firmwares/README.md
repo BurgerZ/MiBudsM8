@@ -135,6 +135,7 @@ REDMI Buds 8 Youth
 | VID | PID | Version | Link | Region | MD5 |
 |-|-|-|-|-|-|
 | 2717 | 50ee | 2.1.0.7 | [2.1.0.7](./china/p79ac/p79ac_2.1.0.7.bin) | CHINA | 2742d925b65f4c528a0e4e43c3059826 |
+| 2717 | 50ee | 2.1.1.6 | [2.1.1.6](./china/p79ac/p79ac_2.1.1.6.bin) | CHINA | 6c7286efa19e89092459addf25cef447 |
 
 # REDMI Buds 8S
 | VID | PID | Version | Link | Region | MD5 |
